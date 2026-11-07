@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1920">
+  <title>Delegates · Intro</title>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/avatars.css">
+  <link rel="stylesheet" href="/intro/intro.css">
+  <script src="/vendor/gsap.min.js"></script>
+  <script type="module" src="/intro/intro.mjs"></script>
+</head>
+<body>
+  <div id="stage">
+    <div class="grain" aria-hidden="true"></div>
+
+    <section id="s-hook" class="scene">
+      <h1 class="type big" id="hook-1" data-text="Ever tried planning a trip"></h1>
+      <h1 class="type big gold" id="hook-2" data-text="with your friends?"></h1>
+    </section>
+
+    <section id="s-chat" class="scene">
+      <div class="phone">
+        <header><div class="group-dot">W</div><div><b>Weekend trip</b><span>Harshil, Daksh, +2</span></div><i id="unread">0</i></header>
+        <div class="feed"><div class="feed-inner" id="feed"></div></div>
+      </div>
+      <div id="toasts"></div>
+    </section>
+
+    <section id="s-count" class="scene">
+      <div class="count-line"><span id="count-num">312</span> messages.</div>
+      <div class="count-line red" id="zero">0 plans.</div>
+      <p class="small" id="familiar">Sound familiar?</p>
+    </section>
+
+    <section id="s-limits" class="scene">
+      <h2 id="limits-title">Everyone has limits.</h2>
+      <div class="chips">
+        <div class="chip lock"><b>Harshil</b>Work 9 to 6. No leave.</div>
+        <div class="chip lock"><b>Daksh</b>Assignment due Monday, 10am.</div>
+        <div class="chip"><b>Budget</b>8k per person, max.</div>
+        <div class="chip"><b>Travel</b>No overnight buses.</div>
+      </div>
+      <p class="small" id="limits-sub">Nobody can juggle them all in a group chat.</p>
+    </section>
+
+    <section id="s-turn" class="scene">
+      <h2 id="turn-title">What if your AIs did the arguing?</h2>
+      <div class="duel">
+        <div class="side left" id="gpt"><div class="av" id="av-gpt"></div><b>GPT</b><span>for Harshil</span></div>
+        <div class="clerk" id="clerk"><img src="/art/seal.svg" alt="" width="120" height="120"><b>The Clerk</b><span>checks every plan</span></div>
+        <div class="side right" id="claude"><div class="av" id="av-claude"></div><b>Claude</b><span>for Daksh</span></div>
+      </div>
+      <div class="bubble l" id="b1"><b>GPT</b>Rishikesh. Leave Saturday 6am, back Sunday 9pm.</div>
+      <div class="stamp bad" id="st1">Clashes with Daksh's Sunday deadline</div>
+      <div class="bubble r" id="b2"><b>Claude</b>Counter: same trip, back by Sunday 1pm.</div>
+      <div class="stamp good" id="st2">Fits both calendars and budgets</div>
+    </section>
+
+    <section id="s-rules" class="scene">
+      <div class="rule" id="r1"><i>01</i>Each AI protects <em>its own person</em>.</div>
+      <div class="rule" id="r2"><i>02</i>A clerk checks <em>every plan</em>.</div>
+      <div class="rule" id="r3"><i>03</i>Only <em>humans</em> sign off.</div>
+      <div class="approvals"><div class="ok" id="ok1">Harshil approved</div><div class="ok" id="ok2">Daksh approved</div></div>
+      <div class="locked" id="locked"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="9" width="12" height="9" rx="1"/><path d="M7 9V6a3 3 0 0 1 6 0v3"/></svg>Trip locked</div>
+    </section>
+
+    <section id="s-any" class="scene">
+      <h2 id="any-title">Not just trips.</h2>
+      <div class="slot-line">Plan <span class="slot"><span class="word">a group project.</span><span class="word">a hackathon build.</span><span class="word">a study session.</span><span class="word">a team offsite.</span><span class="word">a house party.</span><span class="word gold">anything.</span></span></div>
+      <div class="crew" id="crew"></div>
+      <p class="small" id="any-sub">Everyone in the group gets their own advocate.</p>
+    </section>
+
+    <section id="s-title" class="scene">
+      <img class="seal" src="/art/seal.svg" alt="" width="110" height="110">
+      <h1 class="title">delegates<span>.</span></h1>
+      <p class="tagline">Your AIs negotiate. <em>You decide.</em></p>
+      <p class="built">Built on Switch</p>
+    </section>
+
+    <div class="flash" id="flash"></div>
+  </div>
+</body>
+</html>

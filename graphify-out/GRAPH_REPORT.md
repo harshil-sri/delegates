@@ -1,16 +1,16 @@
-# Graph Report - delegates-integration  (2026-11-07)
+# Graph Report - delegates  (2026-11-07)
 
 ## Corpus Check
-- 106 files · ~152,726 words
+- 129 files · ~131,291 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1452 nodes · 2204 edges · 110 communities (107 shown, 3 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 52 edges (avg confidence: 0.8)
+- 1879 nodes · 2861 edges · 140 communities (138 shown, 2 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 56 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e36ca556`
+- Built from commit: `58e6c264`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -117,39 +117,64 @@
 - [[_COMMUNITY_Community 107|Community 107]]
 - [[_COMMUNITY_Community 108|Community 108]]
 - [[_COMMUNITY_Community 109|Community 109]]
+- [[_COMMUNITY_Community 110|Community 110]]
+- [[_COMMUNITY_Community 111|Community 111]]
+- [[_COMMUNITY_Community 112|Community 112]]
+- [[_COMMUNITY_Community 113|Community 113]]
+- [[_COMMUNITY_Community 114|Community 114]]
+- [[_COMMUNITY_Community 115|Community 115]]
+- [[_COMMUNITY_Community 116|Community 116]]
+- [[_COMMUNITY_Community 117|Community 117]]
+- [[_COMMUNITY_Community 118|Community 118]]
+- [[_COMMUNITY_Community 119|Community 119]]
+- [[_COMMUNITY_Community 120|Community 120]]
+- [[_COMMUNITY_Community 121|Community 121]]
+- [[_COMMUNITY_Community 122|Community 122]]
+- [[_COMMUNITY_Community 123|Community 123]]
+- [[_COMMUNITY_Community 124|Community 124]]
+- [[_COMMUNITY_Community 125|Community 125]]
+- [[_COMMUNITY_Community 126|Community 126]]
+- [[_COMMUNITY_Community 127|Community 127]]
+- [[_COMMUNITY_Community 128|Community 128]]
+- [[_COMMUNITY_Community 129|Community 129]]
+- [[_COMMUNITY_Community 130|Community 130]]
+- [[_COMMUNITY_Community 131|Community 131]]
+- [[_COMMUNITY_Community 133|Community 133]]
+- [[_COMMUNITY_Community 135|Community 135]]
+- [[_COMMUNITY_Community 141|Community 141]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `$()` - 56 edges
+1. `$()` - 81 edges
 2. `CourtEngine` - 44 edges
-3. `$()` - 38 edges
-4. `Delegates Courtroom — Art Direction & Frontend Design Blueprint` - 23 edges
-5. `demand()` - 21 edges
-6. `Delegates Courtroom — Art Direction & Frontend Design Blueprint` - 21 edges
-7. `scripts` - 19 edges
-8. `Cc()` - 18 edges
-9. `Creative Veto Court: complete demo and backend design` - 17 edges
-10. `jsonRequest()` - 16 edges
+3. `$()` - 43 edges
+4. `$()` - 34 edges
+5. `$()` - 27 edges
+6. `Delegates Courtroom — Art Direction & Frontend Design Blueprint` - 23 edges
+7. `scripts` - 21 edges
+8. `demand()` - 21 edges
+9. `Delegates Courtroom — Art Direction & Frontend Design Blueprint` - 21 edges
+10. `Cc()` - 18 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `api()` --calls--> `jsonRequest()`  [EXTRACTED]
+  scripts/check-engine.mjs → src/runtime.mjs
 - `liveCaseHash()` --calls--> `digest()`  [EXTRACTED]
   scripts/check-negotiation.mjs → src/court-schema.mjs
 - `gateway()` --calls--> `jsonRequest()`  [EXTRACTED]
-  scripts/setup-room.mjs → src/runtime.mjs
-- `M()` --calls--> `Gd()`  [INFERRED]
-  frontend/public/vendor/ScrollTrigger.min.js → frontend/public/vendor/gsap.min.js
-- `api()` --calls--> `jsonRequest()`  [EXTRACTED]
-  scripts/check-engine.mjs → src/runtime.mjs
-- `gateway()` --calls--> `jsonRequest()`  [EXTRACTED]
   scripts/check-negotiation.mjs → src/runtime.mjs
+- `gateway()` --calls--> `jsonRequest()`  [EXTRACTED]
+  scripts/setup-engine.mjs → src/runtime.mjs
+- `gateway()` --calls--> `jsonRequest()`  [EXTRACTED]
+  scripts/setup-room.mjs → src/runtime.mjs
 
 ## Import Cycles
 - None detected.
 
-## Communities (110 total, 3 thin omitted)
+## Communities (140 total, 2 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.07
-Nodes (42): {ok, results}, receipt, [receiptPath, htmlPath, scriptPath], activeBriefs(), CourtEngine, currentGrants(), initialBriefs, stage() (+34 more)
+Cohesion: 0.22
+Nodes (26): liveCaseHash(), CourtError, demand(), digest(), fields(), roles, strings(), text() (+18 more)
 
 ### Community 1 - "Community 1"
 Cohesion: 0.04
@@ -164,12 +189,12 @@ Cohesion: 0.06
 Nodes (34): additionalProperties, additionalProperties, properties, required, type, additionalProperties, properties, required (+26 more)
 
 ### Community 4 - "Community 4"
-Cohesion: 0.07
-Nodes (39): createFrontendServer(), root, types, copy, engine, [source, out = resolve(root, 'frontend/public/data/replay-signal.json')], objectBrief, sampleBoard() (+31 more)
+Cohesion: 0.12
+Nodes (20): createFrontendServer(), objectBrief, sampleBoard(), createCourtServer(), isAdvisoryRequest(), isAgentCommand(), using(), using() (+12 more)
 
 ### Community 5 - "Community 5"
-Cohesion: 0.09
-Nodes (41): $(), choreography, clearChoreography(), download(), escape(), getCourtUrl(), introTimers, phases (+33 more)
+Cohesion: 0.05
+Nodes (59): $(), avatar(), born, chat, claude, counter, crew, cue() (+51 more)
 
 ### Community 6 - "Community 6"
 Cohesion: 0.07
@@ -180,8 +205,8 @@ Cohesion: 0.08
 Nodes (24): actor, caseId, checks, actualSwitchSourceReadBack, approvalsUnchanged, botAdoptionRejected, briefsUnchanged, twoDistinctNativeHumanAccounts (+16 more)
 
 ### Community 8 - "Community 8"
-Cohesion: 0.08
-Nodes (25): engines, node, name, private, scripts, build, check, check:clerk (+17 more)
+Cohesion: 0.07
+Nodes (29): dependencies, @elevenlabs/elevenlabs-js, engines, node, name, private, scripts, build (+21 more)
 
 ### Community 9 - "Community 9"
 Cohesion: 0.10
@@ -192,16 +217,16 @@ Cohesion: 0.10
 Nodes (19): additionalProperties, anyOf, type, type, enum, type, type, properties (+11 more)
 
 ### Community 11 - "Community 11"
-Cohesion: 0.18
-Nodes (8): client, clerk, pid, result, results, loadCourtConfig(), loadConfig(), SwitchClient
+Cohesion: 0.14
+Nodes (13): client, clerk, pid, result, results, evidence, lines, safe (+5 more)
 
 ### Community 12 - "Community 12"
-Cohesion: 0.23
-Nodes (14): clerk, evidence, mmToken, required, senders, respond(), executable(), ProviderSchemaError (+6 more)
+Cohesion: 0.11
+Nodes (3): CourtEngine, parseCommand(), parseJson()
 
 ### Community 13 - "Community 13"
-Cohesion: 0.21
-Nodes (12): accountPath, cookie, court, engine, principals, users, courtConfigPath, flushCourtOutbox() (+4 more)
+Cohesion: 0.12
+Nodes (19): agentSenders, clerk, ingestion, lockPath, saving, seen, statePath, accountPath (+11 more)
 
 ### Community 14 - "Community 14"
 Cohesion: 0.14
@@ -224,20 +249,20 @@ Cohesion: 0.15
 Nodes (12): 1. Scope, 2. Approved technical approach, 3. Demo mode approach, 4. Demo event sequence, 5. Implementation map, 6. Boundaries and acceptance tests, 7. Event handling requirements, 8. Out of scope (+4 more)
 
 ### Community 19 - "Community 19"
-Cohesion: 0.12
-Nodes (15): Automatic storyboard negotiation, Courtroom frontend API, Courtroom frontend demo, Creative Veto Court, Current scope, Existing backend, Files and runtime data, Integrated courtroom (+7 more)
+Cohesion: 0.06
+Nodes (31): Agents and rules, Architecture, At a glance, Automatic storyboard negotiation, Courtroom frontend API, Courtroom frontend demo, Creative Veto Court, Current scope (+23 more)
 
 ### Community 20 - "Community 20"
-Cohesion: 0.22
-Nodes (11): api(), clerk, proof, gateway(), gateway(), jsonRequest(), scrub(), entries() (+3 more)
+Cohesion: 0.20
+Nodes (15): clerk, evidence, mmToken, required, senders, respond(), executable(), ProviderSchemaError (+7 more)
 
 ### Community 21 - "Community 21"
-Cohesion: 0.15
-Nodes (11): before, clerk, cookie, directory, engine, liveCaseHash(), principals, roomPath (+3 more)
+Cohesion: 0.17
+Nodes (10): before, clerk, cookie, directory, engine, principals, roomPath, server (+2 more)
 
 ### Community 22 - "Community 22"
-Cohesion: 0.13
-Nodes (14): 1. Brand Assets, 2. Self-Hosted Font Assets (WOFF2), 3. Font Licenses, 4. Original courtroom artwork, 5. Trademark boundaries, Claude Spark Mark, Cormorant Garamond Italic, Cormorant Garamond OFL License (+6 more)
+Cohesion: 0.12
+Nodes (16): 1. Brand Assets, 2. Self-Hosted Font Assets (WOFF2), 3. Font Licenses, 4. Original courtroom artwork, 5. Trademark boundaries, Claude Spark Mark, Cormorant Garamond Italic, Cormorant Garamond OFL License (+8 more)
 
 ### Community 23 - "Community 23"
 Cohesion: 0.11
@@ -245,7 +270,7 @@ Nodes (17): Environment, Frontend hearing.mjs Tests (15 tests), Frontend server.
 
 ### Community 24 - "Community 24"
 Cohesion: 0.05
-Nodes (52): x(), A(), B(), Cc(), Db(), Eb(), G(), hc() (+44 more)
+Nodes (47): x(), B(), Cc(), Db(), Eb(), G(), hc(), hf() (+39 more)
 
 ### Community 25 - "Community 25"
 Cohesion: 0.18
@@ -276,8 +301,8 @@ Cohesion: 0.29
 Nodes (6): completedAt, humanApprovals, mode, roomId, runId, turns
 
 ### Community 32 - "Community 32"
-Cohesion: 0.09
-Nodes (47): $(), addBeat(), applyView(), avatars, beatLine(), clean(), connectStream(), esc() (+39 more)
+Cohesion: 0.06
+Nodes (66): mood(), setAvatarState(), $(), act(), actTimers, addBeat(), applyView(), avatars (+58 more)
 
 ### Community 33 - "Community 33"
 Cohesion: 0.29
@@ -336,8 +361,8 @@ Cohesion: 0.50
 Nodes (3): path, root, runtime
 
 ### Community 47 - "Community 47"
-Cohesion: 0.28
-Nodes (7): evidence, lines, safe, root, command(), literal(), readSwitchIdentityBindings()
+Cohesion: 0.10
+Nodes (38): addDays(), checkPlan(), cleanList(), cleanText(), dayRange(), DAYS, describePlan(), describeProfile() (+30 more)
 
 ### Community 48 - "Community 48"
 Cohesion: 0.67
@@ -396,8 +421,8 @@ Cohesion: 0.33
 Nodes (6): 7.1 Judges' animation states, 7.2 Advocate animation states, 7.3 Three-judge ruling choreography, 7.4 Signature moments, 7.5 Suggested animation implementation, 7. Motion and character state system
 
 ### Community 71 - "Community 71"
-Cohesion: 0.04
-Nodes (48): amendments, command, count, creator, lead, bundleDigest, checks, manifest (+40 more)
+Cohesion: 0.15
+Nodes (13): bundleDigest, checks, manifest, panels, passed, preview, review, revision (+5 more)
 
 ### Community 72 - "Community 72"
 Cohesion: 0.40
@@ -440,7 +465,7 @@ Cohesion: 0.33
 Nodes (5): Boundary, Final checks, Open art and integration gates, v1.1 functional rebuild verification, Visual review actually performed
 
 ### Community 83 - "Community 83"
-Cohesion: 0.25
+Cohesion: 0.29
 Nodes (6): checks, { chromium }, failures, output, requireQA, resultsPath
 
 ### Community 84 - "Community 84"
@@ -451,21 +476,25 @@ Nodes (3): checks, failed, passed
 Cohesion: 0.40
 Nodes (4): Changed, Evidence and limitations, Judge-only reference pass, Preserved
 
+### Community 86 - "Community 86"
+Cohesion: 0.12
+Nodes (18): briefs, panels, title, briefs, creator, lead, createdAt, hash (+10 more)
+
 ### Community 87 - "Community 87"
-Cohesion: 0.06
-Nodes (11): ga(), Gd(), ha(), Kc(), ma(), Mc(), na(), oa() (+3 more)
+Cohesion: 0.05
+Nodes (28): Aa(), ab(), Bb(), Cb(), Context(), db(), ga(), ib() (+20 more)
 
 ### Community 88 - "Community 88"
 Cohesion: 0.07
 Nodes (33): creator, lead, finalCopy, forbiddenAssets, goal, negotiable, requiredAssets, requiredCopy (+25 more)
 
 ### Community 89 - "Community 89"
-Cohesion: 0.15
-Nodes (23): figures(), pick, scene, setAll(), solo, stage, arata(), bench() (+15 more)
+Cohesion: 0.09
+Nodes (37): figures(), pick, scene, setAll(), solo, stage, arata(), bench() (+29 more)
 
 ### Community 90 - "Community 90"
-Cohesion: 0.14
-Nodes (23): _assertThisInitialized(), bc(), ea(), eb(), Eo(), fa(), fb(), hc() (+15 more)
+Cohesion: 0.13
+Nodes (26): _assertThisInitialized(), bc(), ea(), eb(), Eo(), fa(), fb(), hc() (+18 more)
 
 ### Community 91 - "Community 91"
 Cohesion: 0.09
@@ -477,19 +506,19 @@ Nodes (20): axeAudit, desktop, mobile, checks, completedAt, consoleLogs, passes,
 
 ### Community 93 - "Community 93"
 Cohesion: 0.17
-Nodes (16): ae(), ce(), fe(), ia(), je(), ka(), ke(), Ld() (+8 more)
+Nodes (19): ae(), Animation(), Ba(), ce(), fe(), gb(), hb(), ia() (+11 more)
 
 ### Community 94 - "Community 94"
-Cohesion: 0.16
-Nodes (15): ab(), Bb(), Cb(), Context(), db(), Fc(), gb(), Gc() (+7 more)
+Cohesion: 0.33
+Nodes (6): Fc(), Gc(), t(), Jp(), wb(), Ya()
 
 ### Community 95 - "Community 95"
 Cohesion: 0.15
 Nodes (12): Added integration regressions, Backend (`src/court-http.mjs`), Commands, Existing Tests, Frontend-Backend Integration Verification, Frontend (`frontend/server.mjs`), Integration Boundaries, Known Boundaries (+4 more)
 
 ### Community 96 - "Community 96"
-Cohesion: 0.15
-Nodes (11): agentSenders, clerk, ingestion, lockPath, saving, seen, statePath, courtDatabasePath (+3 more)
+Cohesion: 0.12
+Nodes (16): Agents and rules, Architecture, At a glance, Delegates Courtroom, How it was built, How it works, How Switch is used, Limitations and what's next (+8 more)
 
 ### Community 97 - "Community 97"
 Cohesion: 0.17
@@ -512,12 +541,12 @@ Cohesion: 0.22
 Nodes (9): unitTestRun2, actual, command, durationMs, exitStatus, expected, failed, passed (+1 more)
 
 ### Community 102 - "Community 102"
-Cohesion: 0.28
-Nodes (9): Aa(), Animation(), Ba(), ja(), la(), Sa(), Ta(), ub() (+1 more)
+Cohesion: 0.05
+Nodes (43): additionalProperties, type, type, items, type, items, type, type (+35 more)
 
 ### Community 103 - "Community 103"
-Cohesion: 0.25
-Nodes (8): me(), Pd(), Td(), Ud(), Vd(), wd(), xd(), zd()
+Cohesion: 0.30
+Nodes (12): creatorReview, amendment, at, boardHash, boardRevision, decision, revisionNotes, sender (+4 more)
 
 ### Community 104 - "Community 104"
 Cohesion: 0.29
@@ -525,7 +554,7 @@ Nodes (6): Contents of this archive, Delegates courtroom: judge redesign context
 
 ### Community 105 - "Community 105"
 Cohesion: 0.29
-Nodes (6): cookies, gateway(), mattermost, secrets, specifications, saveConfig()
+Nodes (5): entries(), flattenContext(), flattenPages(), isAddressed(), SwitchClient
 
 ### Community 106 - "Community 106"
 Cohesion: 0.40
@@ -540,28 +569,128 @@ Cohesion: 0.40
 Nodes (5): unitTestCounts, expected, failed, run1, run2
 
 ### Community 109 - "Community 109"
+Cohesion: 0.05
+Nodes (36): additionalProperties, type, type, description, type, type, additionalProperties, properties (+28 more)
+
+### Community 110 - "Community 110"
+Cohesion: 0.18
+Nodes (11): script.txt, storyboard.html, manifest, assets, caseId, catalogSha256, files, readyAt (+3 more)
+
+### Community 111 - "Community 111"
+Cohesion: 0.20
+Nodes (9): amendments, approvals, caseId, checks, digest, proposal, sender, sourceId (+1 more)
+
+### Community 112 - "Community 112"
+Cohesion: 0.20
+Nodes (9): amendments, boards, briefs, creator, lead, caseId, exportedAt, kind (+1 more)
+
+### Community 113 - "Community 113"
+Cohesion: 0.15
+Nodes (17): api(), clerk, proof, gateway(), gateway(), cookies, gateway(), mattermost (+9 more)
+
+### Community 114 - "Community 114"
+Cohesion: 0.43
+Nodes (8): finalCopy, forbiddenAssets, goal, negotiable, requiredAssets, requiredCopy, content, content
+
+### Community 115 - "Community 115"
+Cohesion: 0.29
+Nodes (7): block, maxProposals, proposals, restart, run, status, negotiation
+
+### Community 116 - "Community 116"
+Cohesion: 0.29
+Nodes (7): view, adopt, beats, caseId, question, stage, version
+
+### Community 117 - "Community 117"
+Cohesion: 0.33
+Nodes (6): code, detail, label, speaker, waitingOn, phase
+
+### Community 118 - "Community 118"
+Cohesion: 0.21
+Nodes (12): copy, engine, [source, out = resolve(root, 'frontend/public/data/replay-signal.json')], defaultFrontendOrigins, parseOrigins(), beat(), courtView(), hiddenBeat() (+4 more)
+
+### Community 119 - "Community 119"
+Cohesion: 0.60
+Nodes (5): at, sender, sourceId, adoption, adoption
+
+### Community 120 - "Community 120"
+Cohesion: 0.40
+Nodes (5): command, count, creator, lead, approvals
+
+### Community 121 - "Community 121"
+Cohesion: 0.40
+Nodes (5): ha(), Kc(), Mc(), Tb(), A()
+
+### Community 122 - "Community 122"
 Cohesion: 0.50
-Nodes (4): ib(), mb(), pb(), Xa()
+Nodes (4): html, receipt, script, exports
+
+### Community 123 - "Community 123"
+Cohesion: 0.50
+Nodes (3): Courtroom Environment Implementation Review, Verification, Visual & Technical Decisions
+
+### Community 124 - "Community 124"
+Cohesion: 0.50
+Nodes (3): cleanUrls, headers, rewrites
+
+### Community 125 - "Community 125"
+Cohesion: 0.17
+Nodes (10): activeBriefs(), currentGrants(), describeBrief(), initialBriefs, ownerName(), stage(), stageText(), stageWords (+2 more)
+
+### Community 126 - "Community 126"
+Cohesion: 0.14
+Nodes (12): apiKey(), files, filter, inputs, lengths, lines, out, root (+4 more)
+
+### Community 127 - "Community 127"
+Cohesion: 0.36
+Nodes (6): {ok, results}, receipt, [receiptPath, htmlPath, scriptPath], verifyReceipt(), boardChecks(), check()
+
+### Community 128 - "Community 128"
+Cohesion: 0.12
+Nodes (16): clients, feed, feedServer, listenerState, lockPath, names, room, seen (+8 more)
+
+### Community 129 - "Community 129"
+Cohesion: 0.29
+Nodes (7): Gd(), je(), ke(), le(), Qd(), gf(), M()
+
+### Community 130 - "Community 130"
+Cohesion: 0.17
+Nodes (11): additionalProperties, anyOf, enum, type, type, properties, counterPlan, decision (+3 more)
+
+### Community 131 - "Community 131"
+Cohesion: 0.08
+Nodes (17): root, types, bankIds, candidates, chromium, done, executablePath, ff (+9 more)
+
+### Community 133 - "Community 133"
+Cohesion: 0.08
+Nodes (40): act(), demoVoices(), moves, placeAbove(), reduced, say(), timers, $() (+32 more)
+
+### Community 135 - "Community 135"
+Cohesion: 0.40
+Nodes (4): Demo script (copy these into Mattermost), How it works, Start it (on the machine that runs the Switch stack), Trip mode: two people, two delegates, one trip
+
+### Community 141 - "Community 141"
+Cohesion: 0.33
+Nodes (8): boardView(), command(), negotiationView(), renderCasePage(), canonical(), escapeHtml(), loadCatalog(), prepareBundle()
 
 ## Knowledge Gaps
-- **749 isolated node(s):** `type`, `additionalProperties`, `required`, `type`, `type` (+744 more)
+- **952 isolated node(s):** `type`, `additionalProperties`, `required`, `type`, `type` (+947 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `$()` connect `Community 32` to `Community 89`, `Community 5`?**
-  _High betweenness centrality (0.018) - this node is a cross-community bridge._
-- **Why does `CourtEngine` connect `Community 0` to `Community 96`, `Community 32`, `Community 4`, `Community 13`, `Community 21`?**
-  _High betweenness centrality (0.014) - this node is a cross-community bridge._
+- **Why does `$()` connect `Community 32` to `Community 89`, `Community 5`, `Community 133`?**
+  _High betweenness centrality (0.113) - this node is a cross-community bridge._
+- **Why does `CourtEngine` connect `Community 12` to `Community 32`, `Community 4`, `Community 13`, `Community 141`, `Community 21`, `Community 118`, `Community 125`?**
+  _High betweenness centrality (0.058) - this node is a cross-community bridge._
 - **What connects `type`, `additionalProperties`, `required` to the rest of the system?**
-  _749 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `Community 0` be split into smaller, more focused modules?**
-  _Cohesion score 0.06884681583476764 - nodes in this community are weakly interconnected._
+  _952 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 1` be split into smaller, more focused modules?**
   _Cohesion score 0.044444444444444446 - nodes in this community are weakly interconnected._
 - **Should `Community 2` be split into smaller, more focused modules?**
   _Cohesion score 0.05555555555555555 - nodes in this community are weakly interconnected._
 - **Should `Community 3` be split into smaller, more focused modules?**
   _Cohesion score 0.05714285714285714 - nodes in this community are weakly interconnected._
+- **Should `Community 4` be split into smaller, more focused modules?**
+  _Cohesion score 0.11932773109243698 - nodes in this community are weakly interconnected._
